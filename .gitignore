@@ -1,0 +1,6 @@
+# Environment and sensitive files
+.env
+access_token.txt
+*.pyc
+*.log
+data/*.xlsx
