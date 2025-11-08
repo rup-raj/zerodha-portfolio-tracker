@@ -1,6 +1,6 @@
-# Environment and sensitive files
 .env
 access_token.txt
+.idea/
 *.pyc
 *.log
 data/*.xlsx
