@@ -14,7 +14,7 @@ A Python-based automation project that connects to the **Zerodha Kite API**, fet
 ---
 
 ## 🧠 Tech Stack
-- **Language:** Python 3.9+
+- **Language:** Python 3.13
 - **APIs:** Zerodha Kite Connect
 - **Libraries:** `pandas`, `openpyxl`, `python-dotenv`, `kiteconnect`
 - **Storage:** Excel (.xlsx)
@@ -38,7 +38,6 @@ A Python-based automation project that connects to the **Zerodha Kite API**, fet
    API_KEY=your_api_key_here
    API_SECRET=your_api_secret_here
    REDIRECT_URL=https://your-redirect-url
-
    
 4. **Run the script**
    ```bash
